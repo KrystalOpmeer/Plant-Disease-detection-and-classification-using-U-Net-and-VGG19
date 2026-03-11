@@ -80,10 +80,3 @@ The model performance is evaluated using:
 - Mobile-based plant disease diagnosis
 - Support for additional crop diseases
 
-## License
-This project is open-source and available for research and educational purposes.
-
-## Author
-Sooryan K R
-Integrated M.Tech CSE
-VIT Vellore
